@@ -1,0 +1,90 @@
+.gridContainer {
+  display: grid;
+  /* Crucial fluid wrapper: minmax means cards compress down to 220px before auto-wrapping */
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1.5rem;
+  width: 100%;
+  max-width: 100%;
+  box-sizing: border-box;
+  margin-top: 1.5rem;
+}
+
+.card {
+  background-color: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 1rem; /* Soft curved borders matching image_4a8669.png */
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 1.5rem;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.02), 0 1px 2px rgba(0, 0, 0, 0.04);
+  box-sizing: border-box;
+  width: 100%;
+}
+
+.cardTop {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  width: 100%;
+}
+
+.iconWrapper {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 0.75rem; /* Clean rounded icon tiles from screenshot */
+}
+
+.percentage {
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+
+/* Screenshot trends use matching green for both up and down indicators */
+.positiveTrend, .negativeTrend {
+  color: #00b44a; 
+}
+
+.cardBottom {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  text-align: left;
+}
+
+.count {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #111827;
+  margin: 0;
+  line-height: 1;
+}
+
+.label {
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: #6b7280;
+  margin: 0;
+}
+
+/* ==========================================================================
+   MOBILE BREAKPOINTS FOR ADAPTIVE WRAPPING
+   ========================================================================== */
+@media (max-width: 640px) {
+  .gridContainer {
+    /* Closes the margins on micro screens to maximize workspace metrics */
+    gap: 1rem;
+  }
+  
+  .card {
+    padding: 1.25rem;
+  }
+
+  .count {
+    font-size: 1.75rem;
+  }
+}

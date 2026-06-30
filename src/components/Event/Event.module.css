@@ -1,0 +1,61 @@
+.cardGrid {
+  display: grid;
+  /* Use 3 columns for the booking section to match your image */
+  grid-template-columns: repeat(3, 1fr); 
+  gap: 20px; /* Match the gap from your StatsCardGroup */
+  padding: 0; /* Remove padding here; let the Dashboard container handle it */
+  width: 100%;
+}
+
+.card {
+  padding: 24px; /* Reduced from 3rem to match the compact look of the screenshot */
+  border-radius: 16px; /* Match the 16px border-radius of the stats cards */
+  color: #ffffff;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: 140px; /* Reduced to match visual weight */
+  cursor: pointer;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+  transition: box-shadow 0.3s ease, filter 0.3s ease;
+}
+
+.card:hover {
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+  filter: brightness(1.05);
+}
+
+.iconBox {
+  margin-bottom: 1.5rem;
+}
+
+.title {
+  margin: 0;
+  font-size: 1.5rem;
+  font-weight: 700;
+  
+}
+
+.desc {
+  margin: 0.5rem 0 0 0;
+  font-size: 0.95rem;
+  opacity: 0.9;
+}
+
+.arrow {
+  margin-top: 0.5rem;
+  display: inline-block;
+  /* Smooth slide animation */
+  transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Arrow moves only when the specific card is hovered */
+.card:hover .arrow {
+  transform: translateX(10px);
+}
+
+@media (max-width: 600px) {
+  .cardGrid {
+    grid-template-columns: 1fr;
+  }
+}

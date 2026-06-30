@@ -1,0 +1,98 @@
+.headerContainer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1.5rem;
+  padding: 2rem 2.5rem;
+  background: linear-gradient(135deg, #0b63f6 0%, #008793 50%, #00b44a 100%);
+  border-radius: 1.25rem;
+  
+  /* CRITICAL RESPONSIVE BOUNDARY FIXES */
+  width: 100%;
+  max-width: 100%;
+  box-sizing: border-box; /* Forces padding to stay inside the width calculation */
+  overflow: hidden; /* Prevents internal elements from breaking margins */
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+}
+
+.textGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  min-width: 0; /* Allows texts to truncate if room vanishes */
+}
+
+.title {
+  font-size: 2.25rem;
+  font-weight: 700;
+  color: #ffffff;
+  margin: 0;
+  letter-spacing: -0.025em;
+}
+
+.subtitle {
+  font-size: 1rem;
+  color: rgba(255, 255, 255, 0.9);
+  margin: 0;
+  font-weight: 400;
+}
+
+.bookingBtn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  background-color: #ffffff;
+  color: #0b63f6;
+  padding: 0.85rem 1.5rem;
+  border-radius: 0.75rem;
+  font-weight: 600;
+  font-size: 1rem;
+  text-decoration: none;
+  white-space: nowrap;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  transition: all 0.2s ease-in-out;
+  flex-shrink: 0; /* Prevents the button from being crushed */
+}
+
+.bookingBtn:hover {
+  background-color: #f8fafc;
+  transform: translateY(-1px);
+}
+
+.plusIcon {
+  font-size: 1.25rem;
+  font-weight: 500;
+  line-height: 1;
+}
+
+/* ==========================================================================
+   MOBILE BREAKPOINT: PREVENTS THE SIDES FROM GETTING CUT OFF
+   ========================================================================== */
+@media (max-width: 768px) {
+  .headerContainer {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1.25rem;
+    padding: 1.5rem 1.25rem; /* Reduces padding so it fits screens as narrow as 320px */
+    border-radius: 1rem;
+  }
+
+  .textGroup {
+    width: 100%;
+  }
+
+  .title {
+    font-size: 1.75rem;
+  }
+
+  .subtitle {
+    font-size: 0.9rem;
+    line-height: 1.45;
+  }
+
+  .bookingBtn {
+    width: 100%; /* Button takes up full mobile layout width to look pristine */
+    padding: 0.9rem 1.25rem;
+  }
+}

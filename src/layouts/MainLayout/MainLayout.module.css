@@ -1,0 +1,41 @@
+.layoutWrapper {
+  display: flex;
+  min-height: 100vh;
+  width: 100%;
+  max-width: 100vw;
+  /* Prevents any minor sub-pixel layout rounding bugs from creating micro-scrolling horizontal bars */
+  overflow-x: hidden; 
+}
+
+.contentArea {
+  flex-grow: 1;
+  background-color: #f9fafb;
+  padding: 32px;
+  
+  /* Matches your persistent Sidebar width */
+  margin-left: 260px; 
+  transition: margin 0.3s ease, padding 0.3s ease;
+  
+  /* ==========================================================================
+     CRITICAL LAYOUT FIXES FOR FLUID WINDOW RESIZING:
+     ========================================================================== */
+  min-width: 0;           /* Crucial: Destroys flex container minimum expansion boundaries */
+  width: 100%;           /* Instructs layout engine to compute widths dynamically */
+  box-sizing: border-box; /* Compresses internal 32px padding within the layout width calculation */
+}
+
+/* ==========================================================================
+   TABLET AND MOBILE BREAKPOINT (TRIGGERED @ 1024PX VIEWPORT WIDTH)
+   ========================================================================== */
+@media (max-width: 1024px) {
+  .contentArea {
+    /* Wipes out the desktop margin spacer so content area claims the full screen width */
+    margin-left: 0;
+    
+    /* 80px top padding provides safe visual clearance for your mobile navbar/hamburger header */
+    padding: 80px 20px 20px 20px;
+    
+    width: 100%;
+    max-width: 100%;
+  }
+}

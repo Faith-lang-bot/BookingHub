@@ -1,0 +1,75 @@
+.container {
+  background-color: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 16px;
+  padding: 1.5rem;
+  margin-top: 1.5rem;
+  width: 100%;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding-bottom: 1.5rem;
+  border-bottom: 1px solid #f1f5f9;
+}
+
+.title {
+  margin: 0;
+  font-size: 1.25rem;
+  color: #1e293b;
+}
+
+.subtitle {
+  margin: 0.25rem 0 0 0;
+  font-size: 0.9rem;
+  color: #64748b;
+}
+
+.viewAllBtn {
+  background: none;
+  border: none;
+  text-decoration: none;
+  color: #0076db;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.viewAllBtn:hover {
+  color: darkblue;
+}
+
+.emptyState {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 3rem 1rem;
+  text-align: center;
+}
+
+.icon {
+  color: #94a3b8;
+  margin-bottom: 1rem;
+}
+
+.message {
+  color: #64748b;
+  margin: 0 0 0.5rem 0;
+}
+
+.createBtn {
+  background: none;
+  border: none;
+  color: #0076db;
+  font-weight: 600;
+  cursor: pointer;
+  font-size: 1rem;
+  text-decoration: none;
+}
+
+.createBtn:hover {
+    color: darkblue;
+
+}

@@ -1,0 +1,13 @@
+.pageWrapper {
+  background-color: #f8fafc;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+.dashboardContainer {
+  max-width: 1200px; /* Aligns all sections to the same width */
+  margin: 0 auto;    /* Centers the entire dashboard */
+  display: flex;
+  flex-direction: column;
+  gap: 20px;         /* Creates consistent 20px space between all sections */
+}

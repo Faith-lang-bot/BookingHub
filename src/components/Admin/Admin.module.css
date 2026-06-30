@@ -1,0 +1,135 @@
+.adminContainer {
+  padding: 2rem;
+  background-color: #f8fafc;
+  min-height: 100vh;
+  font-family: 'Inter', sans-serif;
+}
+
+/* Stats Row - Perfect 4-card grid */
+.statsRow {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+.card {
+  background: white;
+  padding: 1.5rem;
+  border-radius: 12px;
+  border: 1px solid #e2e8f0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+}
+
+.card span {
+  font-size: 1.75rem;
+  font-weight: 700;
+  color: #1e293b;
+}
+
+/* Filter Row */
+.filterRow {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.searchBox {
+  flex-grow: 1;
+  display: flex;
+  align-items: center;
+  background: white;
+  padding: 0.75rem 1rem;
+  border-radius: 8px;
+  border: 1px solid #e2e8f0;
+}
+
+.searchBox input {
+  border: none;
+  margin-left: 10px;
+  width: 100%;
+  outline: none;
+  font-size: 0.95rem;
+}
+
+.filterBtn {
+  background: white;
+  border: 1px solid #e2e8f0;
+  padding: 0.75rem 1.5rem;
+  border-radius: 8px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 500;
+}
+
+/* Table */
+.bookingsTable {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  background: white;
+  border-radius: 12px;
+  border: 1px solid #e2e8f0;
+  overflow: hidden;
+}
+
+.bookingsTable th {
+  text-align: left;
+  padding: 1.2rem;
+  background: #fdfdfd;
+  font-size: 0.75rem;
+  color: #64748b;
+  letter-spacing: 0.05em;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.bookingsTable td {
+  padding: 1.2rem;
+  border-bottom: 1px solid #e2e8f0;
+  vertical-align: middle;
+}
+
+/* Specific elements */
+.bookingId { display: flex; align-items: center; gap: 8px; font-weight: 600; }
+.guests { font-size: 0.8rem; color: #64748b; display: flex; align-items: center; gap: 4px; }
+.badge { padding: 4px 12px; border-radius: 16px; font-size: 0.75rem; font-weight: 500; }
+.confirmed { background: #dcfce7; color: #166534; }
+.pending { background: #fef9c3; color: #854d0e; }
+.cancelled { background: #fee2e2; color: #991b1f; }
+.completed { color: #166534; font-weight: 500; }
+.failed { color: #991b1f; font-weight: 500; }
+.actions { display: flex; gap: 12px; }
+.iconBtn { cursor: pointer; color: #64748b; }
+
+.dropdownContainer {
+  position: relative;
+}
+
+.dropdownMenu {
+  position: absolute;
+  top: 100%;
+  right: 0;
+  background: white;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  padding: 0.5rem;
+  margin-top: 0.5rem;
+  z-index: 10;
+  min-width: 150px;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+}
+
+.dropdownMenu div {
+  padding: 0.5rem;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+.dropdownMenu div:hover {
+  background: #f1f5f9;
+}

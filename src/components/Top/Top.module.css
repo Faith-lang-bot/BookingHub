@@ -1,0 +1,27 @@
+.banner {
+  width: 100%;
+  padding: 24px 32px;
+  /* Gradient matching your screenshot: Blue (left) to Purple (right) */
+  background: linear-gradient(90deg, #2563eb 0%, #a855f7 100%);
+  border-radius: 16px;
+  color: #ffffff;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+  margin-bottom: 20px; /* Spacing for the content below */
+}
+
+.title {
+  margin: 0;
+  font-size: 1.8rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+.subtitle {
+  margin: 4px 0 0 0;
+  font-size: 1rem;
+  opacity: 0.9;
+  font-weight: 400;
+}
